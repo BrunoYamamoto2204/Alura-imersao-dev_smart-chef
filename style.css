@@ -1,0 +1,383 @@
+:root {
+    --header-font: "Mulish", sans-serif;
+    --main-font: "Figtree", sans-serif;
+
+    --options-color: #F4F0F1;
+    --gray-100: #e6e9f0;
+    --gray-200: #cdd3e1;
+    --gray-300: #aab3cc;
+    --gray-400: #555f7d;
+    --gray-500: #454f6a;
+    --gray-600: #363d56;
+    --gray-700: #272f43;
+    --gray-800: #181f2e;
+    --gray-900: #0a0f1a;
+
+    --primary-light: #4de7b7;
+    --primary: #0da170;
+    --primary-dark: #065f46;
+
+    --link-color: #10b981;
+    --link-hover: #0b8a60;
+
+    --success: #22c55e;
+    --warning: #eab308;
+    --warning-dark: #4A2E07;
+    --error: #db1919;
+    --info: #120ee9;
+
+    --text-over-primary: #0a0f1a;
+    --text-over-primary-dark: #e6e9f0;
+    --text-over-primary-light: #0a0f1a;
+    --text-over-success: #0a0f1a;
+    --text-over-warning: #0a0f1a;
+    --text-over-error: #e6e9f0;
+    --text-over-info: #0a0f1a;
+
+    --text-default: #e6e9f0;
+    --secondary-text: #e6e9f0b9;
+    --text-muted: #aab3cc;
+
+    --disabled: #555f7d;
+    --text-disabled: #aab3cc;
+
+}
+
+/* CSS Geral */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: var(--main-font);
+    background-color: var(--gray-900);
+    color: var(--text-default);
+    font-size: 62.5%;
+    font-size: 1.6rem;  
+}
+
+/* Header */
+.header {
+    font-family: var(--header-font);
+    background-color: var(--gray-800);
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.header svg {
+    color: var(--primary);
+    margin-right: 1rem;
+    width: 3.5rem;
+    height: 3.5rem;
+}
+
+.header h1{
+    font-size: 4rem;
+    font-style: italic;
+}
+
+.header h2 {
+    color: var(--gray-300);
+    font-weight: 300;
+    font-size: 1.8rem;
+}
+
+/* Parte Principal */
+.main {
+    background-color: var(--gray-100);
+    margin: 5rem;
+    border-radius: 1rem;
+    padding: 4rem;
+}
+
+/* Input de Pesquisa */
+.searchDiv {
+    display: grid;
+    grid-template-columns: 1fr 0.2fr;
+    gap: 2rem;
+    position: relative;
+}
+
+.searchRevenue {
+    position: relative;
+}
+
+.searchRevenue input {
+    width: 100%;
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+    border: 0.2rem solid var(--gray-300);
+    padding-left: 6rem;
+    font-size: 1.7rem;
+}
+
+.searchRevenue svg {
+    color: var(--primary);
+    position: absolute;
+    z-index: 999;
+    top: 28%;
+    left: 2%;
+}
+
+.searchDiv button {
+    border-radius: 1rem;
+    border: none;
+    background-color: var(--primary-dark);
+    color: var(--gray-100);
+    font-weight: bold;
+    font-size: 1.6rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.searchDiv button:hover{
+    background-color: var(--gray-700);
+    transform: scale(1.02);
+}
+
+/* Opções  */
+.filterDiv {
+    margin-top: 3rem;
+    display: grid;
+    color: var(--gray-700);
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.filterDiv div {
+    display: flex;
+    flex-direction: column;
+}
+
+.filterDiv select {
+    padding: 1rem;
+    border-radius: 0.7rem;
+    margin-top: 1rem;
+}
+
+/* Ingredientes */
+.ingredientsDiv {
+    display: grid;
+    grid-template-columns: 1fr 0.2fr;
+    gap: 2rem;
+    position: relative;
+    margin-top: 3rem;
+    background-color: var(--gray-200);
+    border-radius: 1rem;
+    align-items: center;
+    padding: 2rem;
+}
+
+.searchIngredient{
+    display: flex;
+}
+
+.searchIngredient input {
+    width: 100%;
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+    border: 0.2rem solid var(--gray-300);
+    padding-left: 6rem;
+    font-size: 1.7rem;
+}
+
+.ingredientsDiv button {
+    border-radius: 1rem;
+    border: none;
+    background-color: var(--primary-dark);
+    border: 0.2rem solid transparent;
+    color: var(--gray-100);
+    font-weight: bold;
+    font-size: 1.6rem;
+    padding: 2rem 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.ingredientsDiv button:hover{
+    background-color: var(--gray-700);
+    transform: scale(1.02);
+}
+
+.searchIngredient svg {
+    color: var(--primary);
+    position: absolute;
+    z-index: 999;
+    top: 38%;
+    left: 2.8%;
+}
+
+/* Lista de ingredientes */
+.ingredientList {
+    margin-top: 3rem;
+}
+
+.tag{
+    background-color: var(--primary);
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    display: inline-flex;
+    gap: 0.5rem;
+    margin: 0 0.5rem;
+}
+
+.tag button {
+    border: none;
+    background-color: inherit;
+    color: inherit;
+    font-size: 2rem;
+}
+
+/* Cards */
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin: 8rem;
+    border-radius: 1rem;
+}
+
+.card {
+    display: grid;
+    margin: auto;
+    grid-template-rows: 1fr 1fr;
+    background: linear-gradient(90deg, var(--gray-200), var(--gray-400));
+    width: 100%;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all 0.2s ease-in-out;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+
+.image {
+    text-align: center;
+    padding: 5rem;
+    font-size: 5rem;
+}
+
+.info{
+    background-color: var(--gray-100);
+    color: var(--gray-800);
+    font-weight: bold;
+    padding: 2rem;
+}
+
+.info h2{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.info p {
+    margin-bottom: 0.5rem;
+}
+
+.timeTag {
+    color: var(--primary-dark);
+}
+
+.cardTags {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 2rem;
+    gap: 1rem;
+}
+
+.cardTags span {
+    background-color: var(--gray-200);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+/* Receita completa */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.3); 
+    backdrop-filter: blur(6px);     
+    z-index: 9000;
+    display: none; 
+}
+
+.completeRevenue {
+    position: fixed;       
+    top: 50%;              
+    left: 50%;             
+    transform: translate(-50%, -50%);  
+    background: white; 
+    backdrop-filter: blur(8px);    
+    padding: 2rem;
+    width: 60%;
+
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    
+    z-index: 9999;         
+    display: none;    
+    color: var(--gray-900);     
+}
+
+.revenueHeaderDiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.revenueHeaderDiv h3{
+    color: var(--primary);
+    font-size: 2.5rem;
+}
+
+.revenueHeaderDiv p {
+    font-size: 3rem;
+    cursor: pointer;
+}
+
+.completeRevenueInfo{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 80%;
+    margin-top: 3rem;
+}  
+
+.completeRevenueInfo span{
+    font-weight: bold;
+}
+
+.completeRevenue h4 {
+    margin-top: 3rem;
+    font-size: 2rem;
+}
+
+.completeRevenue hr {
+    border: 0.1rem solid var(--primary-dark);
+    margin: 2rem 0;
+}
+
+.completeRevenue ul, .completeRevenue ol {
+    list-style-position: inside;
+    padding-left: 1.5rem;
+}
+
+.completeRevenue li {
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.descricao{
+    margin-top: 3rem;
+    font-style: italic;
+}

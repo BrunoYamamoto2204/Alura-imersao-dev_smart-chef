@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts - Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide - Ícones -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <title>SmartChef</title>
+</head>
+<body>
+    <div>
+        <header>
+            <div class="header">
+                <h1><i data-lucide="chef-hat"> </i>SmartChef</h1>
+                <h2> Encontre receitas incríveis com ingredientes disponíveis</h2>
+            </div>
+        </header>
+        <main>
+            <!-- Buscar -->
+            <div class="main">
+                <!-- Input de Busca -->
+                <div class="searchDiv">
+                    <div class="searchRevenue">
+                        <i data-lucide="search"></i>
+                        <input 
+                            id="procurarReceita"
+                            type="text"
+                            placeholder="Busque por nome da receita..."
+                        />
+                    </div>
+                    <button onclick="handleClickBuscar()">Buscar</button>
+                </div>
+
+                <!-- Div das Opções -->
+                <div class="filterDiv">
+                    <div>
+                        <label for="max-time">Tempo máximo:</label>
+                        <select name="max-time" id="max-time">
+                            <option value="Todos">Todos</option>
+                            <option value="15">Até 15 min</option>
+                            <option value="30">Até 30 min</option>
+                            <option value="45">Até 45 min</option>
+                            <option value="60">Até 1 hora</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="dificulty">Dificuldade:</label>
+                        <select name="dificulty" id="dificulty">
+                            <option value="Todos">Todos</option>
+                            <option value="Fácil">Fácil</option>
+                            <option value="Média">Média</option>
+                            <option value="Difícil">Difícil</option>
+                        </select>   
+                    </div>
+                    <div>
+                        <label for="type">Tipo:</label>
+                        <select name="type" id="type">
+                            <option value="Todos">Todos</option>
+                            <option value="Café da manhã">Café da manhã</option>
+                            <option value="Almoço">Almoço</option>
+                            <option value="Jantar">Jantar</option>
+                            <option value="Lanche">Lanche</option>
+                            <option value="Sobremesa">Sobremesa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Div dos ingredientes -->
+                <div class="ingredientsDiv">
+                    <div class="searchIngredient">
+                        <i data-lucide="search"></i>
+                        <input 
+                            id="ingredientInput"
+                            type="text"
+                            placeholder="Digite um ingrediente que você têm..."
+                        />
+                    </div>
+                    <button onClick="adicionarIngrdiente()">+ Adicionar</button>
+                </div>
+
+                <!-- Lista de Ingredientes -->
+                <div class="ingredientList">
+                    <!-- Ingredientes -->
+                </div>
+            </div>
+
+            <!-- Receitas -->
+            <div class="cards">
+                <!-- Receitas -->
+            </div>
+
+            <!-- Receita Completa -->
+            <div class="overlay" onclick="fecharReceita()"></div>
+            <div class="completeRevenue"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

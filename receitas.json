@@ -1,0 +1,291 @@
+[
+    {
+        "titulo": "Omelete Simples",
+        "tempo": 10,
+        "dificuldade": "Fácil",
+        "tipo": "Café da manhã",
+        "ingredientes": ["ovos", "sal", "queijo", "tomate"],
+        "descricao": "Omelete clássico perfeito para começar o dia",
+        "modoPreparo": [
+            "Bata 3 ovos em uma tigela",
+            "Adicione sal a gosto",
+            "Aqueça uma frigideira antiaderente",
+            "Despeje os ovos e espalhe uniformemente",
+            "Adicione queijo e tomate picado",
+            "Dobre ao meio quando começar a firmar"
+        ],
+        "porcoes": 1,
+        "calorias": 250,
+        "emoji": "🍳"
+    },
+    {
+        "titulo": "Macarrão Alho e Óleo",
+        "tempo": 20,
+        "dificuldade": "Fácil",
+        "tipo": "Almoço",
+        "ingredientes": ["macarrão", "alho", "azeite", "pimenta"],
+        "descricao": "Receita italiana clássica rápida e deliciosa",
+        "modoPreparo": [
+            "Cozinhe o macarrão em água fervente com sal",
+            "Enquanto isso, fatie 4-5 dentes de alho",
+            "Aqueça azeite em uma frigideira",
+            "Doure o alho levemente no azeite",
+            "Adicione pimenta calabresa a gosto",
+            "Misture o macarrão escorrido ao alho",
+            "Finalize com salsinha picada"
+        ],
+        "porcoes": 2,
+        "calorias": 450,
+        "emoji": "🍝"
+    },
+    {
+        "titulo": "Arroz de Forno com Frango",
+        "tempo": 45,
+        "dificuldade": "Média",
+        "tipo": "Almoço",
+        "ingredientes": ["arroz", "frango", "tomate", "queijo", "cebola"],
+        "descricao": "Prato completo e reconfortante para toda família",
+        "modoPreparo": [
+            "Cozinhe 2 xícaras de arroz e reserve",
+            "Refogue o frango em cubos com cebola",
+            "Adicione tomates picados e temperos",
+            "Misture o arroz ao frango refogado",
+            "Coloque em um refratário",
+            "Cubra com queijo ralado",
+            "Leve ao forno a 180°C por 20 minutos"
+        ],
+        "porcoes": 4,
+        "calorias": 520,
+        "emoji": "🍚"
+    },
+    {
+        "titulo": "Panqueca Americana",
+        "tempo": 25,
+        "dificuldade": "Média",
+        "tipo": "Café da manhã",
+        "ingredientes": ["farinha", "leite", "ovos", "açúcar", "manteiga"],
+        "descricao": "Panquecas fofas perfeitas para o café da manhã",
+        "modoPreparo": [
+            "Misture 1 xícara de farinha com 1 colher de açúcar",
+            "Adicione 1 ovo e 1 xícara de leite",
+            "Mexa até formar massa homogênea",
+            "Aqueça frigideira com um pouco de manteiga",
+            "Despeje porções da massa",
+            "Vire quando formar bolhas na superfície",
+            "Sirva com mel ou frutas"
+        ],
+        "porcoes": 3,
+        "calorias": 320,
+        "emoji": "🥞"
+    },
+    {
+        "titulo": "Salada Caesar Simples",
+        "tempo": 15,
+        "dificuldade": "Fácil",
+        "tipo": "Jantar",
+        "ingredientes": ["alface", "frango", "queijo", "pão"],
+        "descricao": "Salada clássica leve e saborosa",
+        "modoPreparo": [
+            "Lave e rasgue a alface romana",
+            "Grelhe o peito de frango temperado",
+            "Corte o frango em tiras",
+            "Prepare croutons com pão torrado",
+            "Misture tudo em uma tigela",
+            "Adicione queijo parmesão ralado",
+            "Finalize com molho caesar"
+        ],
+        "porcoes": 2,
+        "calorias": 380,
+        "emoji": "🥗"
+    },
+    {
+        "titulo": "Brownie de Caneca",
+        "tempo": 5,
+        "dificuldade": "Fácil",
+        "tipo": "Sobremesa",
+        "ingredientes": ["chocolate", "ovos", "farinha", "açúcar", "manteiga"],
+        "descricao": "Brownie individual pronto em minutos no micro-ondas",
+        "modoPreparo": [
+            "Em uma caneca, misture 1 ovo",
+            "Adicione 3 colheres de açúcar",
+            "Coloque 2 colheres de chocolate em pó",
+            "Adicione 4 colheres de farinha",
+            "Misture 2 colheres de óleo",
+            "Mexa bem até ficar homogêneo",
+            "Micro-ondas por 3 minutos em potência máxima"
+        ],
+        "porcoes": 1,
+        "calorias": 420,
+        "emoji": "🍫"
+    },
+    {
+    "titulo": "Vitamina de Banana com Aveia",
+    "tempo": 5,
+    "dificuldade": "Fácil",
+    "tipo": "Café da manhã",
+    "ingredientes": ["banana", "aveia", "leite", "mel"],
+    "descricao": "Vitamina rápida e nutritiva para começar bem o dia.",
+    "modoPreparo": [
+        "Descasque uma banana",
+        "Coloque no liquidificador com aveia e leite",
+        "Adicione mel a gosto",
+        "Bata até ficar homogêneo"
+    ],
+    "porcoes": 1,
+    "calorias": 220,
+    "emoji": "🥤"
+},
+{
+    "titulo": "Panqueca Americana",
+    "tempo": 15,
+    "dificuldade": "Fácil",
+    "tipo": "Café da manhã",
+    "ingredientes": ["farinha", "leite", "ovo", "açúcar", "fermento"],
+    "descricao": "Panquecas fofinhas perfeitas para o café da manhã.",
+    "modoPreparo": [
+        "Misture os ingredientes secos",
+        "Adicione leite e ovo",
+        "Mexa até ficar homogêneo",
+        "Coloque porções na frigideira e vire quando formar bolhas"
+    ],
+    "porcoes": 2,
+    "calorias": 350,
+    "emoji": "🥞"
+},
+{
+    "titulo": "Frango Grelhado com Legumes",
+    "tempo": 25,
+    "dificuldade": "Média",
+    "tipo": "Almoço",
+    "ingredientes": ["frango", "cenoura", "brócolis", "azeite", "sal"],
+    "descricao": "Frango saudável acompanhado de legumes grelhados.",
+    "modoPreparo": [
+        "Tempere o frango com sal e azeite",
+        "Grelhe o frango até dourar",
+        "Cozinhe os legumes no vapor",
+        "Sirva tudo junto"
+    ],
+    "porcoes": 2,
+    "calorias": 400,
+    "emoji": "🍗"
+},
+{
+    "titulo": "Arroz Carreteiro",
+    "tempo": 40,
+    "dificuldade": "Média",
+    "tipo": "Almoço",
+    "ingredientes": ["arroz", "carne seca", "cebola", "alho", "tomate"],
+    "descricao": "Receita tradicional brasileira saborosa e consistente.",
+    "modoPreparo": [
+        "Dessalgue a carne seca",
+        "Refogue cebola e alho",
+        "Adicione a carne e tomate",
+        "Misture o arroz e cozinhe"
+    ],
+    "porcoes": 4,
+    "calorias": 520,
+    "emoji": "🥘"
+},
+{
+    "titulo": "Strogonoff de Frango",
+    "tempo": 30,
+    "dificuldade": "Fácil",
+    "tipo": "Jantar",
+    "ingredientes": ["frango", "creme de leite", "ketchup", "mostarda", "cebola"],
+    "descricao": "Clássico strogonoff cremoso perfeito para jantar.",
+    "modoPreparo": [
+        "Refogue a cebola",
+        "Adicione o frango e doure",
+        "Misture ketchup e mostarda",
+        "Adicione creme de leite e finalize"
+    ],
+    "porcoes": 3,
+    "calorias": 600,
+    "emoji": "🍛"
+},
+{
+    "titulo": "Peixe Assado com Limão",
+    "tempo": 35,
+    "dificuldade": "Média",
+    "tipo": "Jantar",
+    "ingredientes": ["peixe", "limão", "alho", "sal", "azeite"],
+    "descricao": "Peixe assado leve e aromático para um jantar saudável.",
+    "modoPreparo": [
+        "Tempere o peixe",
+        "Coloque em uma assadeira",
+        "Asse por 30 minutos",
+        "Finalize com limão"
+    ],
+    "porcoes": 2,
+    "calorias": 300,
+    "emoji": "🐟"
+},
+{
+    "titulo": "Bolo de Chocolate Fofinho",
+    "tempo": 45,
+    "dificuldade": "Média",
+    "tipo": "Sobremesa",
+    "ingredientes": ["farinha", "açúcar", "cacau", "ovos", "leite", "fermento"],
+    "descricao": "Um bolo macio e bem chocolatudo para adoçar o dia.",
+    "modoPreparo": [
+        "Misture os secos",
+        "Adicione os líquidos",
+        "Mexa até ficar homogêneo",
+        "Asse por 40 minutos"
+    ],
+    "porcoes": 12,
+    "calorias": 380,
+    "emoji": "🍫"
+},
+{
+    "titulo": "Sorvete Caseiro de Morango",
+    "tempo": 20,
+    "dificuldade": "Fácil",
+    "tipo": "Sobremesa",
+    "ingredientes": ["morango", "creme de leite", "açúcar", "leite condensado"],
+    "descricao": "Sorvete cremoso feito com morangos naturais.",
+    "modoPreparo": [
+        "Bata os morangos",
+        "Adicione creme de leite e leite condensado",
+        "Congele por 4 horas",
+        "Mexa a cada 30 minutos"
+    ],
+    "porcoes": 6,
+    "calorias": 250,
+    "emoji": "🍓"
+},
+{
+    "titulo": "Sanduíche Natural de Frango",
+    "tempo": 10,
+    "dificuldade": "Fácil",
+    "tipo": "Lanche",
+    "ingredientes": ["pão", "frango desfiado", "maionese", "alface", "tomate"],
+    "descricao": "Lanche leve e rico em proteínas.",
+    "modoPreparo": [
+        "Misture o frango com maionese",
+        "Monte o sanduíche com salada",
+        "Sirva gelado"
+    ],
+    "porcoes": 1,
+    "calorias": 300,
+    "emoji": "🥪"
+},
+{
+    "titulo": "Coxinha de Frango Caseira",
+    "tempo": 60,
+    "dificuldade": "Difícil",
+    "tipo": "Lanche",
+    "ingredientes": ["frango", "farinha", "manteiga", "caldo", "farinha de rosca"],
+    "descricao": "Coxinha tradicional brasileira com massa leve.",
+    "modoPreparo": [
+        "Cozinhe o frango e desfie",
+        "Prepare a massa com farinha e caldo",
+        "Recheie e modele",
+        "Empane e frite"
+    ],
+    "porcoes": 15,
+    "calorias": 180,
+    "emoji": "🍗"
+}
+
+]
